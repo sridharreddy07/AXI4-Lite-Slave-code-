@@ -47,9 +47,20 @@ WREADY = 1;
 SO WVALID && WREADY == 1 data accepeted
 
 slave response 
+
+
+similarly for read transaction
+
+
 After  receiving data 0xA5 in addr 0x08 the data is approved
 means Bvalid = 1;
 
 And slave sends acknowlege to master 
 Bready  =1;
 Transaction approved.
+
+when ARVALID AND ARREADY ==1 THEN READ ADDRESS ACCEPTED WHICH IS ARADDR
+
+READ DATA HAPPENS AND, CAN BE READ FROM FULL REG1 WHICH IS A5
+
+WHEN THIS HAPPENS WE HAVE TO SET RREADY AND RVALID ==1 SO THE READ IS COMPLETED.
